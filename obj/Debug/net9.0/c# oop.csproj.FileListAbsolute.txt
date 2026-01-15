@@ -1,0 +1,14 @@
+C:\Users\WALTON\OneDrive\Desktop\c# oop\bin\Debug\net9.0\c# oop.exe
+C:\Users\WALTON\OneDrive\Desktop\c# oop\bin\Debug\net9.0\c# oop.deps.json
+C:\Users\WALTON\OneDrive\Desktop\c# oop\bin\Debug\net9.0\c# oop.runtimeconfig.json
+C:\Users\WALTON\OneDrive\Desktop\c# oop\bin\Debug\net9.0\c# oop.dll
+C:\Users\WALTON\OneDrive\Desktop\c# oop\bin\Debug\net9.0\c# oop.pdb
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\c# oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\c# oop.AssemblyInfoInputs.cache
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\c# oop.AssemblyInfo.cs
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\c# oop.csproj.CoreCompileInputs.cache
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\c# oop.dll
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\refint\c# oop.dll
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\c# oop.pdb
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\c# oop.genruntimeconfig.cache
+C:\Users\WALTON\OneDrive\Desktop\c# oop\obj\Debug\net9.0\ref\c# oop.dll
